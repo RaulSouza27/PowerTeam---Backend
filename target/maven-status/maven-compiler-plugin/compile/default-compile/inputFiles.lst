@@ -1,0 +1,11 @@
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/Dto/LoginRequestDTO.java
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/Dto/LoginResponseDTO.java
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/Enums/LoginResponse.java
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/PowerTeamApplication.java
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/config/SecurityConfig.java
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/config/VersionConfig.java
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/controller/AuthController.java
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/controller/VersionController.java
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/model/User.java
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/repository/UserRepository.java
+/home/raulsouza/Dev/projects/PowerTeam/PowerTeam-Backend/src/main/java/raule/PowerTeam/security/JwtUtil.java
